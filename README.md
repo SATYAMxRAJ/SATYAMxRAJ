@@ -19,27 +19,27 @@
 
 ### 💻 Tech Stack:
 
-**Languages:**
+**Languages:**<br>
 ![JavaScript](https://shields.io)
 ![Python](https://shields.io)
 ![C++](https://shields.io)
 ![C](https://shields.io)
 
-**Frontend:**
+**Frontend:**<br>
 ![React](https://shields.io)
 ![Next JS](https://shields.io)
 ![TailwindCSS](https://shields.io)
 ![HTML5](https://shields.io)
 ![CSS3](https://shields.io)
 
-**Backend & Databases:**
+**Backend & Databases:**<br>
 ![NodeJS](https://shields.io)
 ![Express.js](https://shields.io)
 ![FastAPI](https://shields.io)
 ![MySQL](https://shields.io)
 ![MongoDB](https://shields.io)
 
-**AI, Cloud & DevOps:**
+**AI, Cloud & DevOps:**<br>
 ![Google Gemini](https://shields.io)
 ![AWS](https://shields.io)
 ![Docker](https://shields.io)
