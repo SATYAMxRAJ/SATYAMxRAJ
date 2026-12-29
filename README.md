@@ -11,42 +11,42 @@
 
 ### 🌐 Socials:
 
-[![Portfolio](https://shields.io)](https://satyams.dev)
-[![LinkedIn](https://shields.io)](https://linkedin.com)
-[![Email](https://shields.io)](mailto:satyamraj845415@gmail.com)
+<a href="https://satyams.dev"><img src="https://shields.io" alt="Portfolio" /></a>
+<a href="https://linkedin.com"><img src="https://shields.io" alt="LinkedIn" /></a>
+<a href="mailto:satyamraj845415@gmail.com"><img src="https://shields.io" alt="Email" /></a>
 
 ---
 
 ### 💻 Tech Stack:
 
 **Languages:**<br>
-![JavaScript](https://shields.io)
-![Python](https://shields.io)
-![C++](https://shields.io)
-![C](https://shields.io)
+<img src="https://shields.io" alt="JavaScript" />
+<img src="https://shields.io" alt="Python" />
+<img src="https://shields.io" alt="C++" />
+<img src="https://shields.io" alt="C" />
 
 **Frontend:**<br>
-![React](https://shields.io)
-![Next JS](https://shields.io)
-![TailwindCSS](https://shields.io)
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
+<img src="https://shields.io" alt="React" />
+<img src="https://shields.io" alt="Next JS" />
+<img src="https://shields.io" alt="TailwindCSS" />
+<img src="https://shields.io" alt="HTML5" />
+<img src="https://shields.io" alt="CSS3" />
 
 **Backend & Databases:**<br>
-![NodeJS](https://shields.io)
-![Express.js](https://shields.io)
-![FastAPI](https://shields.io)
-![MySQL](https://shields.io)
-![MongoDB](https://shields.io)
+<img src="https://shields.io" alt="NodeJS" />
+<img src="https://shields.io" alt="Express.js" />
+<img src="https://shields.io" alt="FastAPI" />
+<img src="https://shields.io" alt="MySQL" />
+<img src="https://shields.io" alt="MongoDB" />
 
 **AI, Cloud & DevOps:**<br>
-![Google Gemini](https://shields.io)
-![AWS](https://shields.io)
-![Docker](https://shields.io)
-![Vercel](https://shields.io)
-![Cloudflare](https://shields.io)
-![Git](https://shields.io)
-![GitHub](https://shields.io)
+<img src="https://shields.io" alt="Google Gemini" />
+<img src="https://shields.io" alt="AWS" />
+<img src="https://shields.io" alt="Docker" />
+<img src="https://shields.io" alt="Vercel" />
+<img src="https://shields.io" alt="Cloudflare" />
+<img src="https://shields.io" alt="Git" />
+<img src="https://shields.io" alt="GitHub" />
 
 ---
 
